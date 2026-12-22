@@ -47,6 +47,8 @@ CLAUDE.md から分離した正本（2026-07-06〜）。ビルド手順・公開
 | スクリプト | 用途 |
 |---|---|
 | `test-games.js` | ヘッドレス・スモークテスト（console error/例外/はみ出し検査） |
+| `test-new-games.js` | めいろ・いろまぜ・たいこ の あそびとおしテスト（`npm run test:new`） |
+| `test-uta-pitch.js` | うたあそびの回帰テスト（音程検出など。`npm run test:uta`） |
 | `build-sw.mjs` | sw.js 生成（アセット追加・変更時に実行） |
 | `build-www.mjs` | Capacitor 用 www/ 組み立て（APKビルド前に実行） |
 | `gen-placeholder-art.mjs` | 新ゲーム用プレースホルダー画像の生成（bg/banner/card をヘッドレス Chrome で描画。本番の生成画像が来たら同名ファイルを上書きするだけ） |

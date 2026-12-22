@@ -69,7 +69,7 @@ assets/                 画像・音・共通JS（置き場の規約 → docs/ga
 sw.js                   Service Worker（scripts/build-sw.mjs で自動生成。直接編集しない）
 capacitor.config.json   Capacitor 設定（appId: jp.show17.asobinomori）
 android/                Android ネイティブプロジェクト（→ docs/build-release.md）
-scripts/                test-games.js / build-sw.mjs / build-www.mjs / gen-placeholder-art.mjs（→ docs/build-release.md）
+scripts/                test-games.js / test-new-games.js / test-uta-pitch.js / build-sw.mjs / build-www.mjs / gen-placeholder-art.mjs（→ docs/build-release.md）
 ```
 
 各ゲームは独立した単一HTMLファイル・バニラJS・ビルド不要。見た目のルール（ねんどカード・カラー・タイポ）は各HTMLにインラインで持つ（共通定義は Design.md）。

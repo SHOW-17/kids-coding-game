@@ -111,6 +111,9 @@
 | そっくりわけ | 「Nこ せいかい」 |
 | ぺあさがし | 「Nかい クリア」 |
 | うたあそび | 「Nかい クリア」 |
+| めいろ | 「Nこ クリア」 |
+| いろまぜ | 「Nしょく みつけた」 |
+| たいこ | 「ステージ N クリア」 |
 
 ---
 
@@ -170,7 +173,7 @@ Design.md               デザインシステム「ねんどの森」の定義�
 docs/                   詳細ドキュメント（programming-game / rewards-system / game-notes / build-release / review）
 manifest.webmanifest    PWAマニフェスト
 games/
-  programming.html      プログラミング（🏠でアーケードへ戻る。bgm.js 以外の assets JS を使わない自己完結）
+  programming.html      プログラミング（🏠でアーケードへ戻る。assets の JS は bgm.js・talk.js・guard.js だけを読む自己完結）
   manekko.html          まねっこ（サイモン）
   kimari.html           きまりあそび（パターン推理）
   katachi.html          かたちづくり（タングラム＝かげあわせ方式）
@@ -211,6 +214,8 @@ capacitor.config.json   Capacitor 設定（Androidアプリ化）
 android/                Android ネイティブプロジェクト（Capacitor 生成・Gradle）
 scripts/
   test-games.js         ヘッドレス・スモークテスト
+  test-new-games.js     めいろ・いろまぜ・たいこ の あそびとおしテスト
+  test-uta-pitch.js     うたあそびの回帰テスト（音程検出など）
   build-sw.mjs          sw.js 生成（プリキャッシュ一覧の更新）
   build-www.mjs         Capacitor 用 www/ の組み立て
   gen-placeholder-art.mjs  新ゲーム用プレースホルダー画像の生成
