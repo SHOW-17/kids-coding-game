@@ -18,7 +18,9 @@ allowed-tools: Bash, Read, Edit, Grep, Glob
    sw.js は自動生成なので直接編集しない）
 2. `node scripts/test-games.js` — ヘッドレス・スモークテスト。エラーがあれば**公開せず中断**して報告
 3. GitHub Pages 公開 = master へ push（公開リポジトリのため、秘密情報・権利未クリア素材が
-   含まれていないか push 前に確認する）。作業はブランチ→PR→マージの通常フロー（/ship・/merge）で行う
+   含まれていないか push 前に確認する）。作業はブランチ→PR まで（/ship）。マージ＝公開なので、SHOW の明示的な指示が
+   あるときだけ `gh pr view <番号>` でタイトルを確かめて `gh pr merge <番号> --squash`
+   （`/merge` と `--delete-branch` は使わない）
 4. APK 更新を求められた場合のみ：
    - `node scripts/build-www.mjs`
    - `npx cap sync android`
